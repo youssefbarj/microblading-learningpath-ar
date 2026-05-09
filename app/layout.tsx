@@ -1,14 +1,13 @@
 import type { Metadata } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Tajawal } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { Toaster } from '@/components/ui/toaster'
 import './globals.css'
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+const tajawal = Tajawal({ subsets: ['arabic'], weight: ['400','500','700','800'], display: 'swap' })
 
 export const metadata: Metadata = {
-  title: 'Learning Pathway',
+  title: 'ميكروبليدنغ — مسار التعلم',
   description: 'E-LUMY Learning Path',
   icons: {
     icon: '/favicon.png',
@@ -22,8 +21,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className={`font-sans antialiased`}>
+    <html lang="ar" dir="rtl">
+      <body className={`${tajawal.className} antialiased`}>
         {children}
         <Analytics />
         <Toaster />

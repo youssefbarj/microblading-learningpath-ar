@@ -7,34 +7,34 @@ import { Trash2, Droplets, Flame, AlertTriangle, ShieldCheck, XCircle, CheckCirc
 
 // Simulation 1: Selective Sorting
 const SORTING_ITEMS = [
-  { id: 1, name: "Cuticle Nipper", material: "Metal", category: "sterilization", icon: "✂️" },
-  { id: 2, name: "Used Cotton Pad", material: "Cotton/Organic", category: "trash", icon: "☁️" },
-  { id: 3, name: "Wax Spatula", material: "Wood", category: "trash", icon: "🪵" },
-  { id: 4, name: "Mask Bowl", material: "Plastic", category: "disinfection", icon: "🥣" },
-  { id: 5, name: "Scissors", material: "Metal", category: "sterilization", icon: "✂️" },
-  { id: 6, name: "Nail File", material: "Cardboard", category: "trash", icon: "📄" },
-  { id: 7, name: "Pumice Stone", material: "Stone/Porous", category: "trash", icon: "🪨" },
+  { id: 1, name: "ملقط الجلد المحيط بالظفر", material: "معدن", category: "sterilization", icon: "✂️" },
+  { id: 2, name: "قطعة قطن مستعملة", material: "قطن/عضوي", category: "trash", icon: "☁️" },
+  { id: 3, name: "ملعقة شمع", material: "خشب", category: "trash", icon: "🪵" },
+  { id: 4, name: "وعاء قناع", material: "بلاستيك", category: "disinfection", icon: "🥣" },
+  { id: 5, name: "مقص", material: "معدن", category: "sterilization", icon: "✂️" },
+  { id: 6, name: "مبرد أظافر", material: "كرتون", category: "trash", icon: "📄" },
+  { id: 7, name: "حجر الخفاف", material: "حجر/مسامي", category: "trash", icon: "🪨" },
 ]
 
 const BINS = [
   {
     id: "trash",
-    label: "Trash",
-    sub: "Single Use / Non-Hazardous",
+    label: "النفايات",
+    sub: "استخدام واحد / غير خطرة",
     color: "bg-gray-100 border-gray-300",
     icon: Trash2,
   },
   {
     id: "disinfection",
-    label: "Disinfection",
-    sub: "Plastic / Surfaces",
+    label: "التطهير",
+    sub: "بلاستيك / أسطح",
     color: "bg-blue-50 border-blue-200",
     icon: Droplets,
   },
   {
     id: "sterilization",
-    label: "Sterilization",
-    sub: "Metal / Critical",
+    label: "التعقيم",
+    sub: "معدن / حرج",
     color: "bg-red-50 border-red-200",
     icon: Flame,
   },
@@ -42,35 +42,35 @@ const BINS = [
 
 // Simulation 2: Dermatology
 const DERMA_CARDS = [
-  { id: 1, name: "Cold Sore (Herpes)", img: "👄", contagious: true, info: "HIGHLY CONTAGIOUS (Virus). Refuse the treatment." },
+  { id: 1, name: "قرحة البرد (الهربس)", img: "👄", contagious: true, info: "شديد العدوى (فيروس). ارفضي الجلسة." },
   {
     id: 2,
-    name: "Eczema",
+    name: "الإكزيما",
     img: "🌵",
     contagious: false,
-    info: "NOT CONTAGIOUS. Chronic inflammation. Treatment authorized (gentle products).",
+    info: "غير معدية. التهاب مزمن. الجلسة مسموحة (منتجات لطيفة).",
   },
   {
     id: 3,
-    name: "Nail Fungus",
+    name: "فطريات الأظافر",
     img: "💅",
     contagious: true,
-    info: "CONTAGIOUS (Fungus). Refuse manicure/pedicure.",
+    info: "معدية (فطريات). ارفضي العناية بأظافر اليدين/القدمين.",
   },
   {
     id: 4,
-    name: "Psoriasis",
+    name: "الصدفية",
     img: "⚪",
     contagious: false,
-    info: "NOT CONTAGIOUS. Autoimmune disease. Treatment authorized.",
+    info: "غير معدية. مرض مناعي ذاتي. الجلسة مسموحة.",
   },
-  { id: 5, name: "Warts", img: "✋", contagious: true, info: "CONTAGIOUS (Papillomavirus). Avoid or cover." },
+  { id: 5, name: "الثآليل", img: "✋", contagious: true, info: "معدية (فيروس الورم الحليمي). تجنّبيها أو غطّيها." },
   {
     id: 6,
-    name: "Hives (Urticaria)",
+    name: "الشرى",
     img: "🔴",
     contagious: false,
-    info: "NOT CONTAGIOUS. Allergic reaction. Treatment authorized.",
+    info: "غير معدية. تفاعل تحسّسي. الجلسة مسموحة.",
   },
 ]
 
@@ -78,47 +78,47 @@ const DERMA_CARDS = [
 const EPILATION_CASES = [
   {
     id: 1,
-    zone: "Underarms",
-    history: "Type 1 Diabetes (insulin-dependent)",
-    obs: "Healthy skin",
+    zone: "تحت الإبطين",
+    history: "داء السكري من النوع 1 (يعتمد على الإنسولين)",
+    obs: "بشرة سليمة",
     correct: "orange",
     feedback:
-      "Caution required: Diabetes causes slow healing and loss of sensitivity. Avoid excessively hot wax.",
+      "احذري: داء السكري يُسبّب بطء الالتئام وفقدان الحساسية. تجنّبي الشمع الساخن جداً.",
   },
   {
     id: 2,
-    zone: "Eyebrows",
-    history: "Currently on Accutane treatment",
-    obs: "Thin skin, dry lips",
+    zone: "الحواجب",
+    history: "تتبّع علاج الأكوتان حالياً",
+    obs: "بشرة رقيقة، شفاه جافة",
     correct: "red",
     feedback:
-      "Safety Ensured (Refusal): Accutane thins the skin extremely. Risk of skin tearing! PROHIBITED during treatment + 6 months after.",
+      "السلامة مضمونة (الرفض): الأكوتان يُرقّق البشرة بشكل شديد. خطر تمزّق الجلد! ممنوع أثناء العلاج وَلِـ6 أشهر بعده.",
   },
   {
     id: 3,
-    zone: "Legs",
-    history: "None",
-    obs: "Significant varicose veins, painful to the touch",
+    zone: "الساقان",
+    history: "لا شيء",
+    obs: "دوالي واضحة ومؤلمة عند اللمس",
     correct: "red",
     feedback:
-      "Safety Ensured: Heat dilates veins. Prohibited from applying hot wax on them. Work around them or use cold strips/razor.",
+      "السلامة مضمونة: الحرارة تُوسّع الأوردة. ممنوع وضع الشمع الساخن عليها. اعملي حولها أو استخدمي شرائح باردة/شفرة.",
   },
   {
     id: 4,
-    zone: "Bikini Area",
-    history: "None",
-    obs: "Raised mole (Naevus) with hair",
+    zone: "منطقة البكيني",
+    history: "لا شيء",
+    obs: "شامة بارزة (وحمة) عليها شعر",
     correct: "orange",
     feedback:
-      "Caution required: Never wax over a mole (risk of trauma). Work around it or cut the hair with scissors.",
+      "احذري: لا تستخدمي الشمع فوق شامة أبداً (خطر الإصابة). اعملي حولها أو قصّي الشعر بالمقص.",
   },
   {
     id: 5,
-    zone: "Upper Lip",
-    history: "None",
-    obs: "Healthy skin",
+    zone: "الشفة العليا",
+    history: "لا شيء",
+    obs: "بشرة سليمة",
     correct: "green",
-    feedback: "Green Light: No visible contraindication. You may proceed with the treatment.",
+    feedback: "الضوء الأخضر: لا توجد موانع ظاهرة. يمكنكِ المتابعة في الجلسة.",
   },
 ]
 
@@ -139,14 +139,14 @@ const SortingGame = () => {
     if (binId === currentItem.category) {
       setFeedback({
         type: "success",
-        message: "Excellent! That's the right container.",
+        message: "ممتاز! هذه الحاوية الصحيحة.",
       })
       setScore(score + 1)
     } else {
       const correctBinLabel = BINS.find((b) => b.id === currentItem.category)?.label
       setFeedback({
         type: "error",
-        message: `Wrong! No, ${currentItem.name} is made of ${currentItem.material}. The correct choice was: ${correctBinLabel}.`,
+        message: `خطأ! لا، ${currentItem.name} مصنوع من ${currentItem.material}. الاختيار الصحيح كان: ${correctBinLabel}.`,
       })
     }
   }
@@ -169,23 +169,23 @@ const SortingGame = () => {
 
   return (
     <div className="max-w-2xl mx-auto p-6 bg-white rounded-xl shadow-sm border border-gray-100">
-      <h2 className="text-xl font-bold text-center mb-2 text-slate-800">Mission: Selective Sorting</h2>
+      <h2 className="text-xl font-bold text-center mb-2 text-slate-800">المهمة: الفرز الانتقائي</h2>
       <p className="text-center text-gray-500 mb-8 text-sm">
-        Sort each item into the correct container to ensure sanitary safety.
+        افرزي كل أداة في الحاوية الصحيحة لضمان السلامة الصحية.
       </p>
 
       {completed ? (
         <div className="text-center py-10">
           <div className="text-6xl mb-4">🏆</div>
-          <h3 className="text-2xl font-bold text-slate-800 mb-2">Completed!</h3>
+          <h3 className="text-2xl font-bold text-slate-800 mb-2">تم الإنجاز!</h3>
           <p className="text-gray-600 mb-6">
-            Final Score: {score} / {SORTING_ITEMS.length}
+            النتيجة النهائية: {score} / {SORTING_ITEMS.length}
           </p>
           <button
             onClick={restart}
             className="px-6 py-2 bg-indigo-600 text-white rounded-full hover:bg-indigo-700 transition"
           >
-            Restart
+            إعادة البدء
           </button>
         </div>
       ) : (
@@ -211,14 +211,14 @@ const SortingGame = () => {
                 <h3
                   className={`text-xl font-bold mb-2 ${feedback.type === "success" ? "text-green-700" : "text-red-700"}`}
                 >
-                  {feedback.type === "success" ? "Well Done!" : "Error!"}
+                  {feedback.type === "success" ? "أحسنتِ!" : "خطأ!"}
                 </h3>
                 <p className="text-gray-600 mb-6">{feedback.message}</p>
                 <button
                   onClick={nextItem}
                   className="w-full py-3 bg-slate-900 text-white rounded-xl font-semibold hover:bg-slate-800 transition"
                 >
-                  Next
+                  التالي
                 </button>
               </div>
             </div>
@@ -244,9 +244,9 @@ const SortingGame = () => {
 
           <div className="mt-6 flex justify-between text-sm text-gray-400">
             <span>
-              Item {currentIndex + 1} of {SORTING_ITEMS.length}
+              العنصر {currentIndex + 1} من {SORTING_ITEMS.length}
             </span>
-            <span>Score: {score}</span>
+            <span>النتيجة: {score}</span>
           </div>
         </>
       )}
@@ -264,9 +264,9 @@ const DermaGame = () => {
 
   return (
     <div className="max-w-4xl mx-auto p-6">
-      <h2 className="text-xl font-bold text-center mb-2 text-slate-800">Aesthetic Dermatology</h2>
+      <h2 className="text-xl font-bold text-center mb-2 text-slate-800">الأمراض الجلدية في التجميل</h2>
       <p className="text-center text-gray-500 mb-8 text-sm">
-        Know how to identify to avoid contamination. Click to see the verdict.
+        تعلّمي التعرّف عليها لتجنّب العدوى. اضغطي لرؤية الحكم.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
@@ -283,7 +283,7 @@ const DermaGame = () => {
               >
                 <div className="text-4xl mb-4">{card.img}</div>
                 <h3 className="font-bold text-lg text-slate-700">{card.name}</h3>
-                <p className="text-xs text-gray-400 mt-2">Click to reveal</p>
+                <p className="text-xs text-gray-400 mt-2">اضغطي للكشف</p>
               </div>
 
               {/* Back */}
@@ -294,13 +294,13 @@ const DermaGame = () => {
                 <div
                   className={`text-sm font-bold mb-2 uppercase tracking-wide ${card.contagious ? "text-red-600" : "text-green-600"}`}
                 >
-                  {card.contagious ? "Highly Contagious" : "Not Contagious"}
+                  {card.contagious ? "شديدة العدوى" : "غير معدية"}
                 </div>
                 <p className="text-center text-sm text-gray-700 leading-relaxed">{card.info}</p>
                 <div
                   className={`mt-4 px-3 py-1 rounded-full text-xs font-bold ${card.contagious ? "bg-red-200 text-red-800" : "bg-green-200 text-green-800"}`}
                 >
-                  {card.contagious ? "REFUSE" : "TREATMENT AUTHORIZED"}
+                  {card.contagious ? "ارفضي" : "الجلسة مسموحة"}
                 </div>
               </div>
             </div>
@@ -336,9 +336,9 @@ const EpilationGame = () => {
     <div className="max-w-xl mx-auto p-6 bg-white rounded-xl shadow-sm border border-gray-100">
       <div className="flex justify-between items-center mb-6 border-b pb-4">
         <div>
-          <h2 className="text-xl font-bold text-slate-800">Waxing Safety</h2>
+          <h2 className="text-xl font-bold text-slate-800">سلامة إزالة الشعر بالشمع</h2>
           <p className="text-xs text-gray-500">
-            Case {currentIndex + 1} / {EPILATION_CASES.length}
+            الحالة {currentIndex + 1} / {EPILATION_CASES.length}
           </p>
         </div>
         {feedback && (
@@ -346,23 +346,23 @@ const EpilationGame = () => {
             onClick={nextCase}
             className="flex items-center gap-1 text-sm font-bold text-indigo-600 hover:underline"
           >
-            Next Case <ArrowRight size={16} />
+            الحالة التالية <ArrowRight size={16} />
           </button>
         )}
       </div>
 
       {/* Client File */}
       <div className="bg-slate-50 rounded-lg p-5 mb-6 border border-slate-200">
-        <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Client File</h3>
+        <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">ملف العميلة</h3>
 
         <div className="space-y-4">
           <div>
-            <span className="block text-xs text-gray-500 mb-1">REQUESTED AREA</span>
+            <span className="block text-xs text-gray-500 mb-1">المنطقة المطلوبة</span>
             <span className="font-bold text-slate-800 text-lg">{currentCase.zone}</span>
           </div>
 
           <div>
-            <span className="block text-xs text-gray-500 mb-1">MEDICAL HISTORY</span>
+            <span className="block text-xs text-gray-500 mb-1">السوابق الطبية</span>
             <div className="flex items-start gap-2">
               <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-indigo-400 shrink-0"></span>
               <span className="text-slate-700">{currentCase.history}</span>
@@ -370,7 +370,7 @@ const EpilationGame = () => {
           </div>
 
           <div>
-            <span className="block text-xs text-gray-500 mb-1">VISUAL OBSERVATION</span>
+            <span className="block text-xs text-gray-500 mb-1">الملاحظة البصرية</span>
             <div className="flex items-start gap-2">
               <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-pink-400 shrink-0"></span>
               <span className="text-slate-700">{currentCase.obs}</span>
@@ -382,27 +382,27 @@ const EpilationGame = () => {
       {/* Decision Buttons */}
       {!feedback ? (
         <div className="space-y-3">
-          <p className="text-sm font-bold text-gray-700 mb-2">Your Safety Decision:</p>
+          <p className="text-sm font-bold text-gray-700 mb-2">قرارك بشأن السلامة:</p>
 
           <button
             onClick={() => handleDecision("green")}
             className="w-full p-4 rounded-lg bg-green-50 border border-green-200 text-green-800 font-bold flex items-center justify-center gap-2 hover:bg-green-100 transition"
           >
-            <CheckCircle size={20} /> GREEN LIGHT: Wax without risk
+            <CheckCircle size={20} /> الضوء الأخضر: إزالة بالشمع دون مخاطر
           </button>
 
           <button
             onClick={() => handleDecision("orange")}
             className="w-full p-4 rounded-lg bg-orange-50 border border-orange-200 text-orange-800 font-bold flex items-center justify-center gap-2 hover:bg-orange-100 transition"
           >
-            <AlertTriangle size={20} /> ORANGE: Adapt the technique
+            <AlertTriangle size={20} /> برتقالي: تكييف التقنية
           </button>
 
           <button
             onClick={() => handleDecision("red")}
             className="w-full p-4 rounded-lg bg-red-50 border border-red-200 text-red-800 font-bold flex items-center justify-center gap-2 hover:bg-red-100 transition"
           >
-            <ShieldCheck size={20} /> RED LIGHT: Refuse the treatment
+            <ShieldCheck size={20} /> الضوء الأحمر: ارفضي الجلسة
           </button>
         </div>
       ) : (
@@ -415,17 +415,17 @@ const EpilationGame = () => {
             </div>
             <h3 className="text-lg font-bold text-slate-800 mb-2">
               {currentCase.correct === "red"
-                ? "Refusal Necessary"
+                ? "الرفض ضروري"
                 : currentCase.correct === "orange"
-                  ? "Caution Required"
-                  : "Safety Ensured"}
+                  ? "احذري"
+                  : "السلامة مضمونة"}
             </h3>
             <p className="text-gray-600 mb-6 leading-relaxed">{feedback.message}</p>
             <button
               onClick={nextCase}
               className="px-8 py-3 bg-slate-900 text-white rounded-full font-bold hover:bg-slate-800 transition"
             >
-              Next Case
+              الحالة التالية
             </button>
           </div>
         </div>
@@ -446,13 +446,13 @@ export default function EsthetiquePro() {
         <div className="max-w-5xl mx-auto px-4">
           <div className="flex items-center justify-between h-16">
             <h1 className="text-xl font-black bg-gradient-to-r from-pink-500 to-violet-600 bg-clip-text text-transparent">
-              Esthetics Pro
+              التجميل الاحترافي
             </h1>
             <nav className="flex space-x-1">
               {[
-                { id: "sorting", label: "Selective Sorting" },
-                { id: "derma", label: "Diagnosis" },
-                { id: "safety", label: "Waxing Safety" },
+                { id: "sorting", label: "الفرز الانتقائي" },
+                { id: "derma", label: "التشخيص" },
+                { id: "safety", label: "سلامة إزالة الشعر بالشمع" },
               ].map((tab) => (
                 <button
                   key={tab.id}

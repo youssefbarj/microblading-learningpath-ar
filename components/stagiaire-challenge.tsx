@@ -18,89 +18,89 @@ const StagiaireChallenge = () => {
   const scenarios = [
     {
       id: 1,
-      title: "Running Late",
+      title: "تأخّر في الوصول",
       icon: <Clock className="w-10 h-10 text-pink-500" />,
-      description: "It's 8:55 AM. You start at 9:00 AM but the bus is delayed. You'll arrive at 9:10 AM.",
+      description: "الساعة 8:55 صباحاً. تبدئين في 9:00 صباحاً لكن الحافلة متأخرة. ستصلين في 9:10 صباحاً.",
       options: [
         {
           id: "a",
-          text: "Run without notifying anyone",
+          text: "تركضين دون إخبار أحد",
           isCorrect: false,
-          feedbackTitle: "Oops...",
-          feedbackText: "Lack of professionalism. Notifying is the foundation of respect.",
+          feedbackTitle: "أوه...",
+          feedbackText: "غياب الاحتراف. الإبلاغ هو أساس الاحترام.",
         },
         {
           id: "b",
-          text: "Call to inform them",
+          text: "تتّصلين لإعلامهم",
           isCorrect: true,
-          feedbackTitle: "Excellent reflex!",
-          feedbackText: "Notifying shows your seriousness and allows the team to organize.",
+          feedbackTitle: "ردّ فعل ممتاز!",
+          feedbackText: "الإبلاغ يُظهر جدّيتكِ ويتيح للفريق التنظيم.",
         },
       ],
     },
     {
       id: 2,
-      title: "Tutor's Criticism",
+      title: "انتقاد المدرّبة",
       icon: <Frown className="w-10 h-10 text-pink-500" />,
-      description: "Your tutor sharply corrects you on how you fold towels.",
+      description: "مدرّبتكِ تُصحّح لكِ بحدّة طريقة طيّ المناشف.",
       options: [
         {
           id: "a",
-          text: "Sulk in the corner",
+          text: "تتجمّعين في الزاوية متذمّرة",
           isCorrect: false,
-          feedbackTitle: "Bad attitude",
-          feedbackText: "Being overly sensitive prevents learning.",
+          feedbackTitle: "موقف سيّئ",
+          feedbackText: "الحساسية المفرطة تمنع التعلّم.",
         },
         {
           id: "b",
-          text: "Accept and correct",
+          text: "تتقبّلين النقد وتُصحّحين",
           isCorrect: true,
-          feedbackTitle: "Professional Attitude!",
-          feedbackText: "Accepting criticism is essential for progress.",
+          feedbackTitle: "موقف احترافي!",
+          feedbackText: "تقبّل النقد ضروري للتقدّم.",
         },
       ],
     },
     {
       id: 3,
-      title: "Downtime",
+      title: "وقت فراغ",
       icon: <Hourglass className="w-10 h-10 text-pink-500" />,
-      description: "There are no clients. The salon is quiet. Your tutor is on the phone.",
+      description: "لا توجد عميلات. الصالون هادئ. مدرّبتكِ على الهاتف.",
       options: [
         {
           id: "a",
-          text: "Check your phone",
+          text: "تتفقّدين هاتفكِ",
           isCorrect: false,
-          feedbackTitle: "Oops...",
-          feedbackText: "Phones are prohibited in the presence of clients, even virtually.",
+          feedbackTitle: "أوه...",
+          feedbackText: "الهواتف ممنوعة بحضور العميلات، حتى افتراضياً.",
         },
         {
           id: "b",
-          text: "Tidy up the workstation",
+          text: "ترتّبين مكان العمل",
           isCorrect: true,
-          feedbackTitle: "Initiative validated!",
-          feedbackText: "A professional intern always finds something useful to do.",
+          feedbackTitle: "تم التحقق من المبادرة!",
+          feedbackText: "المتدربة المحترفة تجد دائماً شيئاً مفيداً تفعله.",
         },
       ],
     },
     {
       id: 4,
-      title: "End of Internship",
+      title: "نهاية التدريب",
       icon: <ClipboardList className="w-10 h-10 text-pink-500" />,
-      description: "It's your last day. What do you do before leaving?",
+      description: "إنه يومكِ الأخير. ماذا تفعلين قبل المغادرة؟",
       options: [
         {
           id: "a",
-          text: "Leave quietly",
+          text: "تغادرين بهدوء",
           isCorrect: false,
-          feedbackTitle: "Missed opportunity",
-          feedbackText: "The review is crucial for validating your skills.",
+          feedbackTitle: "فرصة ضائعة",
+          feedbackText: "المراجعة أساسية للتحقّق من مهاراتكِ.",
         },
         {
           id: "b",
-          text: "Ask for the evaluation report",
+          text: "تطلبين تقرير التقييم",
           isCorrect: true,
-          feedbackTitle: "Excellent reflex!",
-          feedbackText: "This is the essential final step to validate your internship.",
+          feedbackTitle: "ردّ فعل ممتاز!",
+          feedbackText: "هذه هي الخطوة الأخيرة الأساسية للتحقّق من تدريبكِ.",
         },
       ],
     },
@@ -155,16 +155,16 @@ const StagiaireChallenge = () => {
           <div className="w-20 h-20 bg-pink-100 rounded-full flex items-center justify-center mx-auto mb-6">
             <Trophy className="w-10 h-10 text-pink-600" />
           </div>
-          <h1 className="text-3xl font-bold text-slate-900 mb-4">Internship Simulation</h1>
+          <h1 className="text-3xl font-bold text-slate-900 mb-4">محاكاة التدريب</h1>
           <p className="text-slate-600 mb-8 leading-relaxed">
-            You are about to experience a professional internship simulation. Choose your reactions to different
-            workplace situations.
+            ستعيشين الآن محاكاة تدريب احترافي. اختاري ردود أفعالكِ تجاه مواقف مختلفة في
+            بيئة العمل.
           </p>
           <button
             onClick={handleStart}
             className="w-full py-4 bg-pink-600 hover:bg-pink-700 text-white rounded-xl font-bold text-lg transition-all transform hover:scale-105 shadow-lg flex items-center justify-center gap-2"
           >
-            Start the simulation <ArrowRight className="w-5 h-5" />
+            ابدئي المحاكاة <ArrowRight className="w-5 h-5" />
           </button>
         </div>
       </div>
@@ -188,18 +188,18 @@ const StagiaireChallenge = () => {
           </div>
 
           <h2 className="text-2xl font-bold text-slate-900 mb-2">
-            {isSuccess ? "Simulation Passed!" : "Simulation to Redo"}
+            {isSuccess ? "تم اجتياز المحاكاة!" : "محاكاة بحاجة إلى إعادة"}
           </h2>
           <p className="text-slate-500 mb-8">
-            You scored {score} out of {scenarios.length} correct answers.
-            {isSuccess ? " You have the right professional reflexes." : " Review some of your behaviors."}
+            حصلتِ على {score} من أصل {scenarios.length} إجابة صحيحة.
+            {isSuccess ? " لديكِ ردود الأفعال الاحترافية الصحيحة." : " راجعي بعض سلوكيّاتكِ."}
           </p>
 
           <button
             onClick={handleRestart}
             className="px-8 py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-full font-semibold transition-colors"
           >
-            Redo the simulation
+            إعادة المحاكاة
           </button>
         </div>
       </div>
@@ -211,9 +211,9 @@ const StagiaireChallenge = () => {
     <div className="min-h-screen bg-[#F3F1FF] flex flex-col items-center justify-start pt-12 p-4 font-sans">
       {/* Header Info */}
       <div className="mb-8 text-center">
-        <h2 className="text-2xl font-bold text-slate-800">Internship Simulation</h2>
+        <h2 className="text-2xl font-bold text-slate-800">محاكاة التدريب</h2>
         <p className="text-slate-500 text-sm mt-1">
-          Situation {currentIndex + 1} of {scenarios.length}
+          الموقف {currentIndex + 1} من {scenarios.length}
         </p>
       </div>
 
@@ -276,7 +276,7 @@ const StagiaireChallenge = () => {
                 onClick={handleNext}
                 className="px-8 py-3 bg-slate-900 text-white rounded-full font-bold shadow-lg hover:bg-slate-800 transition-transform active:scale-95 flex items-center gap-2 mx-auto"
               >
-                Continue <ArrowRight className="w-4 h-4" />
+                متابعة <ArrowRight className="w-4 h-4" />
               </button>
             </div>
           </div>

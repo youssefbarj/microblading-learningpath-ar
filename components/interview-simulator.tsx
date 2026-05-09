@@ -15,21 +15,21 @@ const WIN_THRESHOLD = 70 // Average score needed to win
 const SCENARIO = [
   {
     id: 1,
-    speaker: "SPA DIRECTOR",
-    text: "Hello. I am the Director. Thank you for coming. Your outfit is... interesting.",
+    speaker: "مديرة السبا",
+    text: "مرحباً. أنا المديرة. شكراً على حضوركِ. زيّكِ... مثير للاهتمام.",
     options: [
       {
         id: "A",
-        text: "Yes, this is my everyday outfit, I'm comfortable.",
-        feedback: "Tip: Appearance is crucial in a salon. A sloppy outfit sends the wrong signal.",
+        text: "نعم، هذا زيّي اليومي، وأنا مرتاحة فيه.",
+        feedback: "نصيحة: المظهر أساسي في الصالون. الزيّ غير المرتّب يُرسل إشارة خاطئة.",
         scoreImpact: { sourire: -10, competence: -10 },
         isCorrect: false,
       },
       {
         id: "B",
-        text: "I chose a clean and professional outfit, as the profession requires.",
+        text: "اخترتُ زيّاً نظيفاً ومهنياً كما يتطلب المجال.",
         feedback:
-          "Tip: Perfect. Physical appearance is the first criterion of judgment (lab coat, hair tied back).",
+          "نصيحة: ممتاز. المظهر الخارجي هو أول معيار للحكم (مريول، شعر مربوط).",
         scoreImpact: { sourire: +10, competence: +10 },
         isCorrect: true,
       },
@@ -37,20 +37,20 @@ const SCENARIO = [
   },
   {
     id: 2,
-    speaker: "SPA DIRECTOR",
-    text: "Good. A client arrives 20 minutes late for her facial treatment and she is very stressed. What do you do?",
+    speaker: "مديرة السبا",
+    text: "حسناً. تصل عميلة متأخرة 20 دقيقة عن موعد العناية بوجهها وهي متوتّرة جداً. ماذا تفعلين؟",
     options: [
       {
         id: "A",
-        text: "I tell her it's too late, I have other appointments.",
-        feedback: "Tip: Lack of flexibility. Turning away a client without a solution hurts the spa's reputation.",
+        text: "أخبرها أن الوقت تأخر، عندي مواعيد أخرى.",
+        feedback: "نصيحة: قلة المرونة. صرف عميلة دون حلّ يضرّ بسمعة السبا.",
         scoreImpact: { sourire: -10, competence: 0 },
         isCorrect: false,
       },
       {
         id: "B",
-        text: "I welcome her with a smile and suggest a shorter treatment so as not to disrupt the schedule.",
-        feedback: "Tip: Excellent answer! You demonstrate Flexibility and maintain a Smile.",
+        text: "أستقبلها بابتسامة وأقترح جلسة أقصر حتى لا يختلّ الجدول.",
+        feedback: "نصيحة: إجابة ممتازة! تُظهرين المرونة وتحافظين على الابتسامة.",
         scoreImpact: { sourire: +20, competence: +10 },
         isCorrect: true,
       },
@@ -58,20 +58,20 @@ const SCENARIO = [
   },
   {
     id: 3,
-    speaker: "SPA DIRECTOR",
-    text: "Tell me about your technical skills. What sets you apart?",
+    speaker: "مديرة السبا",
+    text: "أخبريني عن مهاراتكِ التقنية. ما الذي يُميّزكِ؟",
     options: [
       {
         id: "A",
-        text: "I master hot and cold wax hair removal, as well as relaxation massage.",
-        feedback: "Tip: Very good. Citing specific skills reassures about your technical expertise.",
+        text: "أتقن إزالة الشعر بالشمع الساخن والبارد، وكذلك التدليك المُريح.",
+        feedback: "نصيحة: جيد جداً. ذكر مهارات محدّدة يُطمئن بشأن خبرتكِ التقنية.",
         scoreImpact: { sourire: 0, competence: +20 },
         isCorrect: true,
       },
       {
         id: "B",
-        text: "I learn fast, I can do anything.",
-        feedback: "Tip: A bit vague. The recruiter needs to know your actual skills.",
+        text: "أتعلّم بسرعة، يمكنني فعل أيّ شيء.",
+        feedback: "نصيحة: مبهم بعض الشيء. صاحبة العمل تحتاج إلى معرفة مهاراتكِ الفعلية.",
         scoreImpact: { sourire: 0, competence: -5 },
         isCorrect: false,
       },
@@ -79,20 +79,20 @@ const SCENARIO = [
   },
   {
     id: 4,
-    speaker: "SPA DIRECTOR",
-    text: "Thank you. One last thing: why should I choose you?",
+    speaker: "مديرة السبا",
+    text: "شكراً. سؤال أخير: لماذا أختاركِ أنتِ؟",
     options: [
       {
         id: "A",
-        text: "I need to work.",
-        feedback: "Tip: Lack of motivation for the sector. Talk about what you bring to the company.",
+        text: "أحتاج إلى العمل.",
+        feedback: "نصيحة: غياب الدافع للقطاع. تحدّثي عمّا تُضيفينه للمؤسسة.",
         scoreImpact: { sourire: -10, competence: -10 },
         isCorrect: false,
       },
       {
         id: "B",
-        text: "For my gentleness, my soothing voice, and my passion for client well-being.",
-        feedback: "Tip: Bravo. 'Voice texture' and passion are major assets for building client loyalty.",
+        text: "بسبب رقّتي، صوتي المهدّئ، وشغفي براحة العميلة.",
+        feedback: "نصيحة: أحسنتِ. 'لمسة الصوت' والشغف من أهمّ المؤهّلات لبناء ولاء العميلات.",
         scoreImpact: { sourire: +15, competence: +10 },
         isCorrect: true,
       },
@@ -158,10 +158,10 @@ export default function InterviewSimulator() {
     <div className="flex flex-col md:flex-row h-[600px] w-full max-w-6xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden font-sans border border-slate-200">
       {/* --- LEFT COLUMN: AVATAR --- */}
       <div className="w-full md:w-1/3 bg-slate-50 relative flex items-center justify-center border-r border-slate-100">
-        <img src="/images/spa-manager.png" alt="Spa Director" className="w-full h-full object-cover opacity-95" />
+        <img src="/images/spa-manager.png" alt="مديرة السبا" className="w-full h-full object-cover opacity-95" />
         <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6 pt-12">
-          <h2 className="text-white font-bold text-xl">Spa Director</h2>
-          <p className="text-pink-200 text-sm">Job Interview</p>
+          <h2 className="text-white font-bold text-xl">مديرة السبا</h2>
+          <p className="text-pink-200 text-sm">مقابلة عمل</p>
         </div>
       </div>
 
@@ -172,7 +172,7 @@ export default function InterviewSimulator() {
           <div className="flex-1">
             <div className="flex justify-between mb-1">
               <span className="flex items-center text-xs font-bold text-pink-600 uppercase tracking-wider">
-                <Smile className="w-3 h-3 mr-1" /> Smile / Attitude
+                <Smile className="w-3 h-3 mr-1" /> الابتسامة / الموقف
               </span>
               <span className="text-xs font-bold text-slate-600">{scores.sourire}%</span>
             </div>
@@ -186,7 +186,7 @@ export default function InterviewSimulator() {
           <div className="flex-1">
             <div className="flex justify-between mb-1">
               <span className="flex items-center text-xs font-bold text-purple-600 uppercase tracking-wider">
-                <Award className="w-3 h-3 mr-1" /> Competence
+                <Award className="w-3 h-3 mr-1" /> الكفاءة
               </span>
               <span className="text-xs font-bold text-slate-600">{scores.competence}%</span>
             </div>
@@ -258,18 +258,18 @@ export default function InterviewSimulator() {
           {gameState !== "playing" && (
             <div className="text-center p-8 bg-slate-50 rounded-2xl border border-slate-100 animate-in zoom-in-95 duration-300">
               <h3 className={`text-2xl font-bold mb-2 ${gameState === "won" ? "text-green-600" : "text-red-500"}`}>
-                {gameState === "won" ? "CONGRATULATIONS!" : "Sorry..."}
+                {gameState === "won" ? "تهانينا!" : "نعتذر..."}
               </h3>
               <p className="text-slate-600 mb-6">
                 {gameState === "won"
-                  ? "You got the position. Welcome to the team!"
-                  : "Your profile does not yet meet our luxury standards."}
+                  ? "حصلتِ على الوظيفة. مرحباً بكِ في الفريق!"
+                  : "ملفّكِ لا يستوفي بعد معاييرنا الفاخرة."}
               </p>
               <button
                 onClick={restartGame}
                 className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 text-white rounded-full hover:bg-slate-800 transition-colors font-semibold"
               >
-                <RefreshCw className="w-4 h-4" /> Restart the interview
+                <RefreshCw className="w-4 h-4" /> إعادة بدء المقابلة
               </button>
             </div>
           )}
@@ -280,7 +280,7 @@ export default function InterviewSimulator() {
         {/* INPUT AREA */}
         {gameState === "playing" && (
           <div className="p-6 bg-white border-t border-slate-100">
-            <p className="text-xs font-bold text-slate-400 uppercase mb-3 tracking-wider">Your answer:</p>
+            <p className="text-xs font-bold text-slate-400 uppercase mb-3 tracking-wider">إجابتكِ:</p>
             <div className="space-y-3">
               {SCENARIO[currentStep].options.map((option) => (
                 <button

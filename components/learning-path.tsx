@@ -50,7 +50,7 @@ function DesktopView() {
             className="font-medium text-[32px] text-white mb-[10px]"
             style={{ fontFamily: "Outfit, sans-serif", textShadow: "0 0 10px rgba(255, 255, 255, 0.2)" }}
           >
-            Your Learning Pathway
+            مسار التعلم الخاص بكِ
           </h2>
         </div>
 
@@ -99,7 +99,7 @@ function DesktopView() {
               className="absolute -top-[15px] -right-[15px] bg-white text-[10px] font-bold px-2 py-1 rounded-[10px] shadow-md animate-bounce"
               style={{ color: "#000435" }}
             >
-              VALIDATED
+              تم التحقق
             </div>
           </div>
           <div className="absolute top-[85px] w-[220px] text-center">
@@ -107,13 +107,13 @@ function DesktopView() {
               className="font-bold text-[19px] text-white mb-2"
               style={{ fontFamily: "Outfit, sans-serif", textShadow: "0 2px 4px #000000" }}
             >
-              Theory
+              النظرية
             </h3>
             <p
               className="text-[15px] text-white font-semibold leading-[1.4] px-[5px]"
               style={{ textShadow: "0 2px 5px #000000" }}
             >
-              Fundamental foundations successfully acquired.
+              تم اكتساب الأسس الجوهرية بنجاح.
             </p>
           </div>
         </div>
@@ -138,13 +138,13 @@ function DesktopView() {
               className="font-bold text-[19px] text-white mb-2"
               style={{ fontFamily: "Outfit, sans-serif", textShadow: "0 2px 4px #000000" }}
             >
-              Online Multiple-Choice Quiz
+              اختبار اختيار من متعدد عبر الإنترنت
             </h3>
             <p
               className="text-[15px] text-white font-semibold leading-[1.4] px-[5px]"
               style={{ textShadow: "0 2px 5px #000000" }}
             >
-              Test your knowledge on the platform.
+              اختبري معرفتكِ على المنصة.
             </p>
           </div>
         </div>
@@ -169,13 +169,13 @@ function DesktopView() {
               className="font-bold text-[19px] text-white mb-2"
               style={{ fontFamily: "Outfit, sans-serif", textShadow: "0 2px 4px #000000" }}
             >
-              Assignment Validation
+              التحقق من المهمة
             </h3>
             <p
               className="text-[15px] text-white font-semibold leading-[1.4] px-[5px]"
               style={{ textShadow: "0 2px 5px #000000" }}
             >
-              Submit your practice for analysis.
+              قدّمي تدريبكِ للتحليل.
             </p>
           </div>
         </div>
@@ -200,13 +200,13 @@ function DesktopView() {
               className="font-bold text-[19px] text-white mb-2"
               style={{ fontFamily: "Outfit, sans-serif", textShadow: "0 2px 4px #000000" }}
             >
-              Practical Internship
+              التدريب العملي
             </h3>
             <p
               className="text-[15px] text-white font-semibold leading-[1.4] px-[5px]"
               style={{ textShadow: "0 2px 5px #000000" }}
             >
-              Immersion in partner institute.
+              انغماس في معهد شريك.
             </p>
           </div>
         </div>
@@ -231,13 +231,13 @@ function DesktopView() {
               className="font-bold text-[24px] mb-2"
               style={{ fontFamily: "Outfit, sans-serif", color: "#CF9FFF", textShadow: "0 2px 4px #000000" }}
             >
-              CERTIFICATION
+              الشهادة
             </h3>
             <p
               className="text-[15px] text-white font-semibold leading-[1.4] px-[5px]"
               style={{ textShadow: "0 2px 5px #000000" }}
             >
-              Become a certified E-lumy expert.
+              أصبحي خبيرة معتمدة من E-lumy.
             </p>
           </div>
         </div>
@@ -255,33 +255,33 @@ function DesktopView() {
 function MobileView() {
   const nodes = [
     {
-      title: "Theory",
-      description: "Fundamental foundations successfully acquired.",
+      title: "النظرية",
+      description: "تم اكتساب الأسس الجوهرية بنجاح.",
       icon: Check,
       status: "done",
-      badge: "VALIDATED"
+      badge: "تم التحقق"
     },
     {
-      title: "Online Multiple-Choice Quiz",
-      description: "Test your knowledge on the platform.",
+      title: "اختبار اختيار من متعدد عبر الإنترنت",
+      description: "اختبري معرفتكِ على المنصة.",
       icon: Video,
       status: "locked"
     },
     {
-      title: "Assignment Validation",
-      description: "Submit your practice for analysis.",
+      title: "التحقق من المهمة",
+      description: "قدّمي تدريبكِ للتحليل.",
       icon: LaptopMinimal,
       status: "locked"
     },
     {
-      title: "Practical Internship",
-      description: "Immersion in partner institute.",
+      title: "التدريب العملي",
+      description: "انغماس في معهد شريك.",
       icon: Building,
       status: "locked"
     },
     {
-      title: "CERTIFICATION",
-      description: "Become a certified E-lumy expert.",
+      title: "الشهادة",
+      description: "أصبحي خبيرة معتمدة من E-lumy.",
       icon: Trophy,
       status: "final"
     }
@@ -293,7 +293,7 @@ function MobileView() {
       <div className="sticky top-0 z-20 px-4 py-4" style={{ backgroundColor: "rgba(0, 4, 53, 0.95)", backdropFilter: "blur(10px)" }}>
         <div className="flex items-center justify-between mb-2">
           <h1 className="text-xl font-bold text-white" style={{ fontFamily: "Outfit, sans-serif" }}>
-            Your Learning Pathway
+            مسار التعلم الخاص بكِ
           </h1>
           <img
             src="/images/elumy-logo.png"
@@ -384,7 +384,7 @@ function MobileView() {
                     <div className="mt-2 inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-semibold"
                          style={{ backgroundColor: "rgba(207, 159, 255, 0.2)", color: "#CF9FFF" }}>
                       <div className="w-1.5 h-1.5 rounded-full bg-purple-400 animate-pulse" />
-                      In progress
+                      قيد التقدم
                     </div>
                   )}
                 </div>
